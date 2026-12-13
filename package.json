@@ -1,0 +1,20 @@
+{
+  "name": "envgap-cli",
+  "version": "0.1.0",
+  "description": "What does your code read that nothing provides? Reconciles every env var your source actually touches against .env files, CI configs, docker-compose and k8s manifests.",
+  "type": "module",
+  "bin": { "envgap": "bin/envgap.mjs" },
+  "files": ["bin/", "src/", "README.md", "ROADMAP.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test test/envgap.test.mjs",
+    "demo": "node examples/demo.mjs"
+  },
+  "keywords": [
+    "dotenv", "environment-variables", "config", "drift", "ci", "devops",
+    "cli", "zero-dependency", "kubernetes", "docker-compose", "static-analysis"
+  ],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/maile456/envgap.git" },
+  "author": "maile456"
+}

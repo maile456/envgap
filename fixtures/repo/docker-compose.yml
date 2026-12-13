@@ -1,0 +1,7 @@
+services:
+  api:
+    image: app
+    environment:
+      DATABASE_URL: postgres://db/app
+      REDIS_URL: redis://cache:6379
+      CACHE_TTL: "300"

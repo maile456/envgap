@@ -1,0 +1,13 @@
+node_modules/
+npm-debug.log*
+*.tgz
+.DS_Store
+.vscode/
+.idea/
+coverage/
+
+# never commit real secrets; fixtures intentionally contain fake ones
+.env
+.env.local
+.env.*.local
+!.env.example
